@@ -1,0 +1,6 @@
+release/*.pdf
+release/*.xlsx
+release/*.csv
+release/*.zip
+release/*.txt
+__pycache__/
