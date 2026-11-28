@@ -196,7 +196,7 @@
       const desc = state.lang === 'ko' ? c.descKo : c.descEn;
       const cta = state.lang === 'ko' ? '즉시 다운로드 →' : 'Instant Download →';
       return (
-        '<a class="companion-card" href="' + c.url + '" target="_blank" rel="noopener">' +
+        '<a class="companion-card" href="' + c.url + '" target="_blank" rel="noopener" data-umami-event="gumroad-click">' +
           '<div>' +
             '<div class="companion-tag">' + c.tag + ' · ' + c.price + '</div>' +
             '<h4>' + title + '</h4>' +
