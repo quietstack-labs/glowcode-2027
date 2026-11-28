@@ -64,6 +64,7 @@
       btnStory: '9:16 Story PNG',
       btnWide: '16:9 X Card PNG',
       btnCopy: 'Copy Share Link',
+      btnShareX: 'Share on X ↗',
       exportNote: 'Privacy guarantee: PNG cards and share links never include weight, age, or calories.',
       upsellEyebrow: 'COMPLETE 90-DAY WINTER ARC SYSTEM',
       upsellTitle: 'Turn Your GlowCode Into a 90-Day Physical Transformation.',
@@ -136,6 +137,7 @@
       btnStory: '9:16 스토리 PNG',
       btnWide: '16:9 X 카드 PNG',
       btnCopy: '공유 링크 복사',
+      btnShareX: 'X에 결과 공유 ↗',
       exportNote: '프라이버시 보장: 저장되는 PNG 카드와 공유 링크에는 체중·나이·칼로리가 절대 포함되지 않습니다.',
       upsellEyebrow: '90일 윈터아크 풀 패키지',
       upsellTitle: '진단 결과를 90일 실제 외모·체형 변화로 완성하세요.',
@@ -532,6 +534,20 @@
       window.history.replaceState(null, '', '?' + qs);
       document.getElementById('exportStatus').textContent = I18N[state.lang].copied;
     });
+
+    const shareXBtn = document.getElementById('btnShareX');
+    if (shareXBtn) {
+      shareXBtn.addEventListener('click', function () {
+        if (!currentResult) return;
+        const qs = Engine.encodeShareParams(currentResult, state.lang);
+        const url = window.location.origin + window.location.pathname + '?' + qs;
+        const arch = (currentResult.archetype && (currentResult.archetype.name?.[state.lang] || currentResult.archetype.name?.en || currentResult.archetype.title?.[state.lang] || currentResult.archetype.title?.en)) || '2027 GlowCode';
+        const text = state.lang === 'ko'
+          ? `내 2027 글로우코드 아우라: "${arch}" — 60초 무료 비주얼 리셋 진단`
+          : `My 2027 GlowCode visual aura is "${arch}" — decode your 90-day Winter Arc blueprint`;
+        window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url), '_blank', 'noopener,noreferrer');
+      });
+    }
 
     const buyBtn = document.getElementById('primaryBuyBtn');
     if (buyBtn && Config.gumroadUrl) {
