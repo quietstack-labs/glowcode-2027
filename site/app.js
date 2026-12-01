@@ -3,7 +3,7 @@
 
   const Engine = window.GlowCodeEngine;
   const Config = window.GLOWCODE_CONFIG || {
-    gumroadUrl: 'https://playmaster72.gumroad.com/l/glowcode-2027?offer_code=CYBER40',
+    gumroadUrl: 'https://quietstack-labs.github.io/glowcode-2027/',
     companions: []
   };
 

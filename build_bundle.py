@@ -41,7 +41,7 @@ for d in (SITE, TESTS, RELEASE, IMAGES, WORKFLOWS):
 def write_supporting_files():
     (SITE / "config.js").write_text(
         """window.GLOWCODE_CONFIG = {
-  gumroadUrl: "https://playmaster72.gumroad.com/l/glowcode-2027?offer_code=CYBER40",
+  gumroadUrl: "https://quietstack-labs.github.io/glowcode-2027/",
   offerCode: "CYBER40",
   companions: [
     {
@@ -51,7 +51,7 @@ def write_supporting_files():
       titleKo: "2027 식단 & 장보기 예산 플래너",
       descEn: "Automated weekly macro meal planner, grocery list & pantry budget.",
       descKo: "주간 식단·장보기·식비 자동 계산 엑셀/구글시트 + 15p PDF.",
-      url: "https://playmaster72.gumroad.com/l/meal-planner-2027?offer_code=CYBER40"
+      url: "https://quietstack-labs.github.io/"
     },
     {
       tag: "2027 LIFE OS",
@@ -60,7 +60,7 @@ def write_supporting_files():
       titleKo: "2027 라이프 & 머니 플래너",
       descEn: "Full-year habit architecture, monthly goals & personal finance cockpit.",
       descKo: "2027 연간 습관·목표·자산 관리 올인원 플래너.",
-      url: "https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40"
+      url: "https://quietstack-labs.github.io/calendar-2027/"
     },
     {
       tag: "DATING & CHARM",
@@ -69,7 +69,7 @@ def write_supporting_files():
       titleKo: "러브코드 2027 연애·궁합 플레이북",
       descEn: "Decode attachment style, 2-person chemistry & 64 high-attraction scripts.",
       descKo: "애착 유형·2인 궁합 분석 + 64종 실전 대화 스크립트.",
-      url: "https://playmaster72.gumroad.com/l/lovecode-2027?offer_code=CYBER40"
+      url: "https://quietstack-labs.github.io/lovecode-2027/"
     },
     {
       tag: "2027 DESTINY",
@@ -78,7 +78,7 @@ def write_supporting_files():
       titleKo: "페이트카드 2027 신년 운세 플레이북",
       descEn: "12-month lunar, tarot & timing playbook for love and wealth breakthroughs.",
       descKo: "2027년 월별 연애·재물 타이밍과 사주·타로 아키타입 풀 리포트.",
-      url: "https://playmaster72.gumroad.com/l/fatecard-2027?offer_code=CYBER40"
+      url: "https://fatecard-2027.pages.dev/"
     }
   ]
 };
@@ -1064,7 +1064,7 @@ Support: alborotv@gmail.com
 
 - **Title:** GlowCode 2027 — 90-Day Visual Aura, Facial De-Bloat & Body Recomp Playbook Kit
 - **URL Slug:** `glowcode-2027`
-- **Checkout URL:** `https://playmaster72.gumroad.com/l/glowcode-2027` (40% off with `CYBER40` -> $7.20)
+- **Checkout URL:** `https://quietstack-labs.github.io/glowcode-2027/` (40% off with `CYBER40` -> $7.20)
 - **Price:** $12 USD
 - **Upload ZIP:** `deliverables/glowcode-2027/release/glowcode-2027-v1.0.zip`
 - **Cover Image:** `deliverables/glowcode-2027/images/cover-1280x720.png`
