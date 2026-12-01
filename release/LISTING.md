@@ -2,7 +2,7 @@
 
 - **Title:** GlowCode 2027 — 90-Day Visual Aura, Facial De-Bloat & Body Recomp Playbook Kit
 - **URL Slug:** `glowcode-2027`
-- **Checkout URL:** `https://quietstack-labs.github.io/glowcode-2027/` (40% off with `CYBER40` -> $7.20)
+- **Checkout URL:** `https://quietstack-labs.github.io/glowcode-2027/` ($12)
 - **Price:** $12 USD
 - **Upload ZIP:** `deliverables/glowcode-2027/release/glowcode-2027-v1.0.zip`
 - **Cover Image:** `deliverables/glowcode-2027/images/cover-1280x720.png`

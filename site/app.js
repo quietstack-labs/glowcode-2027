@@ -9,7 +9,6 @@
 
   const I18N = {
     en: {
-      promoPill: 'CYBER40 · 40% OFF KIT',
       sharedCta: 'Decode Your Own GlowCode →',
       eyebrow: '2027 VISUAL AURA & BODY RECOMP DIAGNOSTIC',
       heroTitle: 'Your 2027 Glow-Up,<br>Decoded Like an Editorial.',
@@ -74,16 +73,14 @@
       b2: '5-Tab Auto-Formula Excel / Google Sheets Command Tracker (Mifflin-St Jeor + 90-day streak grid)',
       b3: '56 EN/KO High-Protein Glow Meals, De-Bloat Drinks & 10-Min Habit Library (Notion/CSV)',
       b4: '1-Page Printable 14-Day Camera-Ready Mirror Checklist PDF (instant digital download)',
-      priceCode: 'AUTO-APPLIED CODE: CYBER40 (40% OFF)',
       buyCta: 'Get GlowCode 2027 Kit →',
       buyFootnote: 'Instant ZIP download · Works in Excel, Google Sheets & Notion · One-time purchase',
-      compTitle: 'Live 2027 Companion Kits (40% Off With CYBER40)',
+      compTitle: 'Live 2027 Companion Kits',
       footerNote: 'Wellness & aesthetic planning tool for educational purposes; not medical advice.',
       copied: 'Share link copied! Send it to a friend or drop it in your bio.',
       downloaded: 'High-DPI editorial card downloaded.'
     },
     ko: {
-      promoPill: 'CYBER40 · 키트 40% 할인',
       sharedCta: '내 글로우코드도 진단하기 →',
       eyebrow: '2027 비주얼 아우라 & 바디 리컴프 진단',
       heroTitle: '2027 글로우업 코드,<br>화보 리포트처럼 진단하세요.',
@@ -148,10 +145,9 @@
       b2: '5개 탭 자동 수식 엑셀/구글 시트 트래커 (기초대사·단백질 자동 계산 + 90일 스트릭)',
       b3: '56종 한/영 고단백 글로우 식단·디블로트 음료·10분 습관 라이브러리 (Notion/CSV)',
       b4: '1페이지 출력용 14일 카메라-레디 리셋 체크리스트 PDF (즉시 다운로드)',
-      priceCode: '코드 자동 적용: CYBER40 (40% 즉시 할인)',
       buyCta: 'GlowCode 2027 풀 키트 받기 →',
       buyFootnote: '결제 즉시 ZIP 다운로드 · 엑셀/구글시트/노션 호환 · 1회 결제 평생 소장',
-      compTitle: '지금 바로 구매 가능한 2027 컴패니언 키트 (CYBER40 40% 할인)',
+      compTitle: '지금 바로 구매 가능한 2027 컴패니언 키트',
       footerNote: '본 도구는 셀프케어·라이프스타일 계획용 정보 제공 도구이며 의학적 진단을 대체하지 않습니다.',
       copied: '공유 링크가 복사되었습니다! 인스타 바이오나 친구에게 바로 보내보세요.',
       downloaded: '고해상도 에디토리얼 PNG 카드가 저장되었습니다.'
